@@ -1,6 +1,5 @@
 package com.example.audio
 
-import android.media.audiofx.AudioEffect
 import android.media.audiofx.LoudnessEnhancer
 import kotlin.math.roundToInt
 
@@ -27,7 +26,7 @@ class GlobalMixBoostController {
         val clamped = percent.coerceIn(0, 200)
         val gainMb = when {
             clamped <= 100 -> 0
-            else -> (((clamped / 100.0) - 1.0).coerceAtMost(1.0) * 602.0).roundToInt() * 10
+            else -> (((clamped / 100.0) - 1.0).coerceAtMost(1.0) * 602.0).roundToInt()
         }
 
         return try {
