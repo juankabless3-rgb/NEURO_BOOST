@@ -25,25 +25,22 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Ensure ephemeral debug keystore exists
+      - name: Restore stable debug signing key
         run: |
-          if [ ! -f debug.keystore ]; then
-            keytool -genkeypair -v \
-              -keystore debug.keystore \
-              -storepass android \
-              -alias androiddebugkey \
-              -keypass android \
-              -keyalg RSA \
-              -keysize 2048 \
-              -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
-          fi
+          base64 --decode .github/keys/neuroboost-debug.keystore.b64 > debug.keystore
+          keytool -list -keystore debug.keystore -storepass android -alias androiddebugkey
 
       - name: Run JVM unit and Robolectric tests
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 
       - name: Build installable debug APK
         run: ./gradlew :app:assembleDebug --stacktrace
+
+      - name: Verify APK signature
+        run: |
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          test -s "$APK"
+          apksigner verify --verbose "$APK"
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
