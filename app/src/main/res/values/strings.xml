@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">NEUROBOOST</string>
+    <string name="brand_title">NEUROBOOST</string>
+    <string name="brand_tagline">UNLEASH YOUR SOUND POWER.</string>
+    <string name="brand_subtitle">DIGITAL AUDIO AMPLIFIER</string>
+
+    <string name="amp_state_ready">DSP READY</string>
+    <string name="amp_state_muted">OUTPUT MUTED</string>
+    <string name="amp_state_attached">SESSION LIVE</string>
+
+    <string name="status_label">STATUS</string>
+    <string name="status_ready">READY</string>
+    <string name="status_muted">MUTED</string>
+    <string name="status_active">ACTIVE</string>
+
+    <string name="distortion_label">DISTORTION</string>
+    <string name="distortion_protected">PROTECTED</string>
+    <string name="distortion_limiting">LIMITER ON</string>
+    <string name="distortion_bypassed">BYPASSED</string>
+
+    <string name="volume_title">VOLUME</string>
+    <string name="volume_subtitle">Master output</string>
+    <string name="volume_range_badge">0-100%</string>
+    <string name="volume_scale_min">0%</string>
+    <string name="volume_scale_mid">50%</string>
+    <string name="volume_scale_max">100%</string>
+    <string name="volume_slider_cd">Control de volumen maestro de 0 a 100 por ciento</string>
+    <string name="volume_icon_cd">Icono de salida maestra de volumen</string>
+
+    <string name="boost_title">BOOST</string>
+    <string name="boost_subtitle">Neural overdrive</string>
+    <string name="boost_range_badge">0-200%</string>
+    <string name="boost_scale_min">0%</string>
+    <string name="boost_scale_mid">100%</string>
+    <string name="boost_scale_max">200%</string>
+    <string name="boost_slider_cd" formatted="false">Control de boost neural de 0 a 200 por ciento (100% unitario, 200% 2x)</string>
+    <string name="boost_icon_cd">Icono de overdrive neural</string>
+
+    <string name="dsp_panel_title">DSP ENGINE · OUTPUT</string>
+    <string name="dsp_gain_label">GAIN STAGE</string>
+    <string name="dsp_ceiling_label">CEILING</string>
+    <string name="dsp_output_label">OUTPUT</string>
+    <string name="dsp_session_label">SESSION</string>
+    <string name="dsp_session_unbound">UNBOUND</string>
+    <string name="dsp_session_attached">ATTACHED</string>
+    <string name="dsp_session_unavailable">NO EFFECT</string>
+    <string name="dsp_gain_muted">0.00x · -∞</string>
+    <string name="dsp_gain_unity">1.00x · 0.0 dB</string>
+    <string name="dsp_gain_format">%1$.2fx · %2$+.1f dB</string>
+
+    <string name="device_speaker">SPEAKER</string>
+    <string name="device_headphones">HEADPHONES</string>
+    <string name="device_bluetooth">BLUETOOTH</string>
+    <string name="device_external">EXTERNAL</string>
+    <string name="device_unknown">DETECTING</string>
+
+    <string name="dsp_honest_note" formatted="false">STREAM_MUSIC live · 100% = 1.0x unity, 200% = 2.0x. Android blocks silent global boost; attach an audio session or MediaProjection with consent.</string>
+    <string name="dsp_honest_note_attached">STREAM_MUSIC synced and hardware AudioEffect attached to active session.</string>
+
+    <string name="diagnostics_title">DSP ARCHITECTURE</string>
+    <string name="diagnostics_volume_row">Master Output (STREAM_MUSIC)</string>
+    <string name="diagnostics_volume_detail">Hardware step %1$d / %2$d</string>
+    <string name="diagnostics_boost_row">DSP Gain Stage (Phase 6)</string>
+    <string name="diagnostics_boost_detail">%1$d%% · %2$.2fx linear · %3$s</string>
+    <string name="diagnostics_limiter_row">Peak Limiter &amp; Clipping Protection</string>
+    <string name="diagnostics_limiter_detail">Ceiling %1$.1f dBFS · %2$d clipped prevented · %3$d sat. events</string>
+    <string name="diagnostics_limiter_toggle">Anti-clipping limiter</string>
+    <string name="diagnostics_reset_stats">Reset counters</string>
+
+    <string name="diagnostics_devices_row">Detected Output Devices</string>
+    <string name="diagnostics_devices_empty">No output routes reported by AudioManager.</string>
+    <string name="diagnostics_device_active_tag">ACTIVE</string>
+
+    <string name="diagnostics_caps_row">Android Audio Route Capabilities</string>
+    <string name="diagnostics_cap_supported">Available</string>
+    <string name="diagnostics_cap_unavailable">Unavailable</string>
+    <string name="diagnostics_cap_consent">Requires MediaProjection consent</string>
+    <string name="diagnostics_cap_stream_music">Volume STREAM_MUSIC</string>
+    <string name="diagnostics_cap_loudness">LoudnessEnhancer FX</string>
+    <string name="diagnostics_cap_dynamics">DynamicsProcessing (API 28+)</string>
+    <string name="diagnostics_cap_capture">AudioPlaybackCapture (API 29+)</string>
+    <string name="diagnostics_cap_global">Universal silent app boost: Not permitted by Android</string>
+
+    <string name="diagnostics_session_row">Audio Session Hook</string>
+    <string name="diagnostics_session_unbound">Standalone mode (no external session attached; amplification is not simulated).</string>
+    <string name="diagnostics_session_attached">Attached to audio session ID %1$d.</string>
+    <string name="diagnostics_session_unavailable">AudioEffect unavailable on this device or session.</string>
+
+    <string name="diagnostics_reset_boost">Unity (100%)</string>
+    <string name="diagnostics_close">Close</string>
+
+    <string name="logo_cd">Logotipo neuronal de NEUROBOOST</string>
+    <string name="status_card_cd">Estado del motor DSP y volumen maestro. Toca para ver diagnóstico.</string>
+    <string name="distortion_card_cd">Estado de protección contra clipping. Toca para ver diagnóstico.</string>
+    <string name="dsp_strip_cd">Resumen del motor DSP y dispositivo de salida. Toca para abrir diagnóstico.</string>
+    <string name="level_indicator_cd">Indicador de nivel actual</string>
+    <string name="percent_format">%1$d%%</string>
+</resources>

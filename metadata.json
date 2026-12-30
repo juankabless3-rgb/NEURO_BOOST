@@ -1,0 +1,6 @@
+{
+  "name": "NEUROBOOST",
+  "description": "Amplificador de audio digital nativo con controles de volumen maestro, overdrive neural y arquitectura DSP con protección contra clipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
